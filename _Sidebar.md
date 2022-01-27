@@ -1,0 +1,8 @@
+* [Home](https://github.com/ajpalok/tailsite-host/wiki)
+* [Settings](https://github.com/ajpalok/tailsite-host/wiki/Settings)
+  * [Site](https://github.com/ajpalok/tailsite-host/wiki/Settings#site)
+  * [Advanced](https://github.com/ajpalok/tailsite-host/wiki/Settings#advanced)
+  * [Social](https://github.com/ajpalok/tailsite-host/wiki/Settings#social)
+  * [Contact](https://github.com/ajpalok/tailsite-host/wiki/Settings#contact)
+  * [Site permission](https://github.com/ajpalok/tailsite-host/wiki/Settings#site-permissions)
+  * [Language](https://github.com/ajpalok/tailsite-host/wiki/Settings#language)
