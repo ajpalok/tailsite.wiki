@@ -6,3 +6,5 @@
   * [Contact](https://github.com/ajpalok/tailsite-host/wiki/Settings#contact)
   * [Site permission](https://github.com/ajpalok/tailsite-host/wiki/Settings#site-permissions)
   * [Language](https://github.com/ajpalok/tailsite-host/wiki/Settings#language)
+* [Post](https://github.com/ajpalok/tailsite-host/wiki/Post)
+  * [Front Matter Properties](https://github.com/ajpalok/tailsite-host/wiki/Post#front-matter-properties)
