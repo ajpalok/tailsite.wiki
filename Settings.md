@@ -171,6 +171,18 @@ Example with hero:
 show_hero: true
 ```
 
+![Tailsite with Hero post](https://res.cloudinary.com/thaas/image/upload/v1643350435/tailsite_xxncms.png)
+
+
+Example without hero:
+
+```
+# _config.yml
+show_hero: false
+```
+
+![Tailsite without Hero post](https://res.cloudinary.com/thaas/image/upload/v1643359173/tailsite_without_hero_d3bvwn.png)
+
 #### `author_cover`
 Type: boolean
 
