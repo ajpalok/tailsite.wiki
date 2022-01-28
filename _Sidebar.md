@@ -11,3 +11,5 @@
   * [Language](https://github.com/ajpalok/tailsite/wiki/Settings#language)
 * [Post](https://github.com/ajpalok/tailsite/wiki/Post)
   * [Front Matter Properties](https://github.com/ajpalok/tailsite/wiki/Post#front-matter-properties)
+* [Deployment](https://github.com/ajpalok/tailsite/wiki/Deployment)
+  * [GitHub Pages](https://github.com/ajpalok/tailsite-host/wiki/Deploy#github-pages)
