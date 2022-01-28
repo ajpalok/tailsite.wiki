@@ -104,7 +104,7 @@ Type: _string_
 
 The email is used for the Contact page info.
 
-Leaving this and formspree_form_id blank won't show in Contact page.
+Leaving this blank won't show Email Address in Contact page.
 
 Example:
 
@@ -119,7 +119,7 @@ Type: _string_
 
 The Formspree ID is used in Contact page.
 
-Leaving this blank won't show a Contact page.
+Leaving this blank won't show a Contact form in Contact page. Get the id from [formspree.io](https://formspree.io)
 
 Example:
 
