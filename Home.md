@@ -1,1 +1,1 @@
-Welcome to the tailsite wiki!
+Welcome to the tailsite wiki
